@@ -18,6 +18,18 @@
 - 💬 Ask me about **JavaScript, responsive UI, and web fundamentals**
 - 📫 How to reach me: **[shreyaa27yadavgmail.com@gmail.com](mailto:shreyaa27yadavgmail.com@gmail.com)**
 
+<h3 align="center">Languages & Tools</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="46" height="46" alt="HTML5" title="HTML5" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="46" height="46" alt="CSS3" title="CSS3" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" title="JavaScript" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="46" height="46" alt="MySQL" title="MySQL" />
+</p>
+
 <h3 align="center">Professional Snapshot</h3>
 
 <div align="center">
