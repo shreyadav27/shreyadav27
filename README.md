@@ -5,7 +5,7 @@
   <h3>An aspiring web developer from India</h3>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9A7&center=true&vCenter=true&width=520&lines=Learning+JavaScript+and+Databases;Turning+creative+ideas+into+web+experiences;Building+one+project+at+a+time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C9A7&center=true&vCenter=true&width=560&lines=Learning+JavaScript+and+Databases;Designing+clean+responsive+web+experiences;Building+one+project+at+a+time" alt="Typing SVG" />
   </p>
 
 </div>
@@ -15,20 +15,24 @@
 ### About me
 
 - 🌱 I’m currently learning **JavaScript** and **Database**
-- 💬 Ask me about **creative ideas**
+- 💬 Ask me about **JavaScript, responsive UI, and web fundamentals**
 - 📫 How to reach me: **[shreyaa27yadavgmail.com@gmail.com](mailto:shreyaa27yadavgmail.com@gmail.com)**
 
-### Creative corner
+<h3 align="center">Professional Snapshot</h3>
 
-```js
-const shreya = {
-  role: "Aspiring Web Developer",
-  country: "India",
-  currentlyLearning: ["JavaScript", "Database"],
-  askMeAbout: "Creative ideas",
-  mindset: "Code. Create. Grow."
-};
-```
+<div align="center">
+
+| ✦ Focus | ✦ Details |
+| --- | --- |
+| **Role** | Aspiring Web Developer |
+| **Based in** | India |
+| **Currently learning** | JavaScript, Database fundamentals |
+| **Creative direction** | Clean layouts, responsive interfaces, and meaningful user experiences |
+| **Working style** | Thoughtful, consistent, detail-focused |
+
+<sub><em>Building polished web projects with curiosity, clarity, and steady improvement.</em></sub>
+
+</div>
 
 <!--
 **shreyadav27/shreyadav27** is a special repository because its `README.md` appears on your GitHub profile.
