@@ -46,6 +46,12 @@
 
 </div>
 
+<h3 align="center">Commit Graph</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreyadav27&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Shreya Yadav's GitHub commit graph" />
+</p>
+
 <!--
 **shreyadav27/shreyadav27** is a special repository because its `README.md` appears on your GitHub profile.
 
