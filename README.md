@@ -14,8 +14,8 @@
 
 ### About me
 
-- 🌱 I’m currently learning **JavaScript** and **Database**
-- 💬 Ask me about **JavaScript, responsive UI, and web fundamentals**
+- 🌱 I’m currently learning **JavaScript, Python, C++** and **Database**
+- 💬 Ask me about **JavaScript, Python, C++, responsive UI, and web fundamentals**
 - 📫 How to reach me: **[shreyaa27yadavgmail.com@gmail.com](mailto:shreyaa27yadavgmail.com@gmail.com)**
 
 <h3 align="center">Languages & Tools</h3>
@@ -27,6 +27,10 @@
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" title="JavaScript" />
   &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="46" height="46" alt="Python" title="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="46" height="46" alt="C++" title="C++" />
+  &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="46" height="46" alt="MySQL" title="MySQL" />
 </p>
 
@@ -36,13 +40,13 @@
 
 | ✦ Focus | ✦ Details |
 | --- | --- |
-| **Role** | Aspiring Web Developer |
+| **Role** | Aspiring Web Developer crafting clean, responsive web experiences |
 | **Based in** | India |
-| **Currently learning** | JavaScript, Database fundamentals |
-| **Creative direction** | Clean layouts, responsive interfaces, and meaningful user experiences |
-| **Working style** | Thoughtful, consistent, detail-focused |
+| **Learning path** | JavaScript, Python, C++, and Database fundamentals |
+| **Creative direction** | Minimal layouts, intuitive flows, and user-first details |
+| **Builder mindset** | Curious, consistent, detail-focused, and always improving |
 
-<sub><em>Building polished web projects with curiosity, clarity, and steady improvement.</em></sub>
+<sub><em>Turning ideas into polished interfaces, one thoughtful project at a time.</em></sub>
 
 </div>
 
